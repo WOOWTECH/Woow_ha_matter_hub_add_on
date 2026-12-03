@@ -1,9 +1,8 @@
-# v2.2.0-alpha.1019
+# v2.2.0-alpha.1022
 
 ## Changes
 
-- fix: mark controllers experimental, keep labels, fix health polling, warn on limits, add aria labels (914c8d21)
-- docs: add v2.2.0-alpha.1015 through 1018 to README and docs index (7f903040)
+- ci: show release hints in stable notes and fix changelog downloads (60aa83c8)
 
 ---
 ⚠️ **This is an alpha release** - use at your own risk!
