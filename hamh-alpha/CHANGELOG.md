@@ -1,9 +1,9 @@
-# v2.2.0-alpha.1040
+# v2.2.0-alpha.1044
 
 ## Changes
 
-- fix: preserve bridge state across imports, restores and restarts (aa87edcf)
-- docs: add v2.2.0-alpha.1039 to README and docs index (#572) (2ee80cd4)
+- feat: show entity names, device names and areas in the UI (#580, #589) (b3396bd7)
+- docs: add v2.2.0-alpha.1042 and v2.2.0-alpha.1043 to README (#588) (13246403)
 
 ---
 ⚠️ **This is an alpha release** - use at your own risk!
