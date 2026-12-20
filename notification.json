@@ -5,21 +5,21 @@
     "hamh-alpha": {
       "id": "hamh-alpha",
       "name": "Home-Assistant-Matter-Hub (Alpha)",
-      "version": "2.2.0-alpha.1036",
+      "version": "2.2.0-alpha.1049",
       "repository": "WOOWTECH/Woow_ha_matter_hub_add_on",
-      "source_sha": "c49fcb03f0b8dda54f1ff8cf045db14c5e0cf33f",
+      "source_sha": "e9d8c178d8a53aef3a60a74b6d3736f61c297328",
       "source_path": "hamh-alpha",
       "config_file": "config.yaml",
-      "config_sha256": "sha256:a2657caf35cd8c0ded989f2e77dfd4fa5d053debb9082027da57d53c5e435657",
-      "archive_sha256": "sha256:f8b4719e391a88a8e31e792222814864263e49f710c0e2551c01f7f4f91addc5",
-      "context_fingerprint": "sha256:5ab8cc2f7fbe88226bc3bea4a1f9b608da50ca47ec90565b45cb81a01d4eeae8",
-      "material_fingerprint": "sha256:73a8f0ae402214fd8049cb557e6aecb4e0697763a43483697301fea89e009f30",
+      "config_sha256": "sha256:28cb46a2906878cdbd788d0a5595339330849af10514ecd5c79e3d6d191597e8",
+      "archive_sha256": "sha256:f02f76285f7bf951da9c8b21017db49c6cefd12fddc2837c309aa637883b21e0",
+      "context_fingerprint": "sha256:53183032f0e614d03ae377e0d4b03bd0d75f039b9898d230d828e422c25395dd",
+      "material_fingerprint": "sha256:60f73730f31c24623b6c040cc87ce7a38b1c2c2d056b3c5ce2f8d39cd6814f1d",
       "architectures": [
         "aarch64",
         "amd64"
       ],
       "config": {
-        "version": "2.2.0-alpha.1036",
+        "version": "2.2.0-alpha.1049",
         "image": "ghcr.io/woowtech/ha-mirror-ghcr-io-riddix-home-assistant-matter-hub-addon",
         "slug": "hamh-alpha",
         "name": "Home-Assistant-Matter-Hub (Alpha)",
@@ -68,21 +68,21 @@
       "source_build_supported": false,
       "images": {
         "aarch64": {
-          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-riddix-home-assistant-matter-hub-addon:2.2.0-alpha.1036",
-          "index_digest": "sha256:78586009bfafade7bce3082a6969b29625cb97f17753e9df7512084f6fbb762a",
-          "digest": "sha256:3c6cec05e3c6939ddb416244716134ef27b3a6f9dfa5dde781afa717e4980b45",
+          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-riddix-home-assistant-matter-hub-addon:2.2.0-alpha.1049",
+          "index_digest": "sha256:de9869df2035de4ebb33bf602632cfb47deb880b2b5f609d2f6e054b5fa6f5ef",
+          "digest": "sha256:549f763feed63219737de743ca8d7e4f59945a2752d06ad6f0d8e0efc8f9cc37",
           "source_revision": "bddd6646b846dc44b2ceb744d5a0229191d7ecef"
         },
         "amd64": {
-          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-riddix-home-assistant-matter-hub-addon:2.2.0-alpha.1036",
-          "index_digest": "sha256:78586009bfafade7bce3082a6969b29625cb97f17753e9df7512084f6fbb762a",
-          "digest": "sha256:6822771276d1d518472ab05b1a0111ca10b5b0484cbedaf7cca4628de0e801fd",
+          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-riddix-home-assistant-matter-hub-addon:2.2.0-alpha.1049",
+          "index_digest": "sha256:de9869df2035de4ebb33bf602632cfb47deb880b2b5f609d2f6e054b5fa6f5ef",
+          "digest": "sha256:e9a2a3635b10ff55d3e3ad726b7b59ca8196ed4fc94f32cab15287ab4ee10619",
           "source_revision": "bddd6646b846dc44b2ceb744d5a0229191d7ecef"
         }
       },
       "delivery": "published-image",
       "validation": "manifest+architecture-images+configured-CI",
-      "publisher_run_id": "49206645883",
+      "publisher_run_id": "50575881094",
       "channel": "prerelease"
     },
     "hamh-testing": {
@@ -161,21 +161,21 @@
     "hamh": {
       "id": "hamh",
       "name": "Home-Assistant-Matter-Hub",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "repository": "WOOWTECH/Woow_ha_matter_hub_add_on",
-      "source_sha": "c49fcb03f0b8dda54f1ff8cf045db14c5e0cf33f",
+      "source_sha": "e9d8c178d8a53aef3a60a74b6d3736f61c297328",
       "source_path": "hamh",
       "config_file": "config.yaml",
-      "config_sha256": "sha256:9d25d8056ffdbe357f3b3f83e50f205da0132d1b7a8a58e1835448a05700a403",
-      "archive_sha256": "sha256:f8b4719e391a88a8e31e792222814864263e49f710c0e2551c01f7f4f91addc5",
-      "context_fingerprint": "sha256:7fdd45aedbfe0ee42c804cb01b2edac12c0957db7b8a4c018c2a1806f6737947",
-      "material_fingerprint": "sha256:01063bf837858c10d7b351c0f57cc31412f218675e97904b9d0c368e7dee9c25",
+      "config_sha256": "sha256:635e94e382936ab86d92891c9fe08bd8709db0bead448f0d8592409039c77e16",
+      "archive_sha256": "sha256:f02f76285f7bf951da9c8b21017db49c6cefd12fddc2837c309aa637883b21e0",
+      "context_fingerprint": "sha256:09bf1b2a83e36ebbc63da8bc12c84556f811169dfc26b281a58dbb4e464e1e9b",
+      "material_fingerprint": "sha256:21fe28da1ef6fdf8862bd0192ce705c875ac4cba904223704a92b718e9ddd872",
       "architectures": [
         "aarch64",
         "amd64"
       ],
       "config": {
-        "version": "2.1.1",
+        "version": "2.1.2",
         "image": "ghcr.io/woowtech/ha-mirror-ghcr-io-riddix-home-assistant-matter-hub-addon",
         "slug": "hamh",
         "name": "Home-Assistant-Matter-Hub",
@@ -224,21 +224,21 @@
       "source_build_supported": false,
       "images": {
         "aarch64": {
-          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-riddix-home-assistant-matter-hub-addon:2.1.1",
-          "index_digest": "sha256:b44aca72fe73f509f61a93ab892ea5546ccf68e97700336662b723f9b8a6a288",
-          "digest": "sha256:9a8bd9862e17c119a263d9a9033e9b2e6d54b28c0c08f5fcf7524b7d6dd7a295",
+          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-riddix-home-assistant-matter-hub-addon:2.1.2",
+          "index_digest": "sha256:2c7067eaeafdc1296068d5b447eacd3663c5037aca95923b3e7f7b8b2349223a",
+          "digest": "sha256:ea6e6ef86632296c350810311a26a99ccadb07a8c91fab5961b94022495b1eb7",
           "source_revision": "bddd6646b846dc44b2ceb744d5a0229191d7ecef"
         },
         "amd64": {
-          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-riddix-home-assistant-matter-hub-addon:2.1.1",
-          "index_digest": "sha256:b44aca72fe73f509f61a93ab892ea5546ccf68e97700336662b723f9b8a6a288",
-          "digest": "sha256:700fec2a28d7f63fc0bfc77ca4175a575478fbf8051749f95ad6c9ee5c4e8d3b",
+          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-riddix-home-assistant-matter-hub-addon:2.1.2",
+          "index_digest": "sha256:2c7067eaeafdc1296068d5b447eacd3663c5037aca95923b3e7f7b8b2349223a",
+          "digest": "sha256:e2dba74d8a7a3b444bb74c18bf9d7675713720e2755e8a2d080399ad4db05ce8",
           "source_revision": "bddd6646b846dc44b2ceb744d5a0229191d7ecef"
         }
       },
       "delivery": "published-image",
       "validation": "manifest+architecture-images+configured-CI",
-      "publisher_run_id": "49206645883",
+      "publisher_run_id": "50575881094",
       "channel": "stable"
     }
   }
