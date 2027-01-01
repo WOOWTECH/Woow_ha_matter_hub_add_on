@@ -1,5 +1,5 @@
-last_sync: 2026-12-31T03:22:17Z
+last_sync: 2027-01-01T03:24:08Z
 upstream_url: https://github.com/RiDDiX/home-assistant-addons
 upstream_branch: main
-upstream_commit: 51382defb74427675e39a42938ed9669e57c942c
+upstream_commit: df41937f25959fd082c67fcad341e983944ea750
 mirror_image_prefix: ghcr.io/woowtech/ha-mirror-
